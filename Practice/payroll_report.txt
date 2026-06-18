@@ -1,0 +1,4 @@
+------ EMPLOYEE PAYROLL REPORT ------
+Name: Pratyush Bidari | Pay: $500.0
+Name: Siddhartha Kohar | Pay: $1800.0
+Name: Saurav Shah | Pay: $125.0
